@@ -6,21 +6,23 @@ export const BG_TEXTURE = asset('lechon/bg-tile.webp');
 
 export const MAPS_URL = 'https://maps.app.goo.gl/qLsP7hAX2Byi8UyW9';
 
+
 export const PRICES = [
-  { size: 'De Leche', liveWeight: '7–9', pax: 10, price: 7000, featured: false },
-  { size: 'Small 1', liveWeight: '10–11', pax: 15, price: 8000, featured: false },
-  { size: 'Small 2', liveWeight: '12–13', pax: 18, price: 8300, featured: false },
-  { size: 'Regular', liveWeight: '14–16', pax: 25, price: 9000, featured: false },
-  { size: 'Medium 1', liveWeight: '17–19', pax: 30, price: 9400, featured: false },
-  { size: 'Medium 2', liveWeight: '20–21', pax: 35, price: 10000, featured: false },
-  { size: 'Large 1', liveWeight: '22–23', pax: 40, price: 10500, featured: false },
-  { size: 'Large 2', liveWeight: '24–26', pax: 50, price: 11500, featured: false },
-  { size: 'Xtra Large', liveWeight: '27–29', pax: 60, price: 12500, featured: false },
-  { size: 'Jumbo 1', liveWeight: '30–32', pax: 70, price: 13500, featured: false },
-  { size: 'Jumbo 2', liveWeight: '33–35', pax: 80, price: 14500, featured: false },
-  { size: 'Fiesta 1', liveWeight: '36–38', pax: 90, price: 15500, featured: false },
-  { size: 'Fiesta 2', liveWeight: '39–40', pax: 100, price: 16500, featured: true },
+  { size: 'De Leche', liveWeight: '7–9', pax: '8–10', price: 7000, featured: false },
+  { size: 'Small 1', liveWeight: '10–11', pax: '13–16', price: 8000, featured: false },
+  { size: 'Small 2', liveWeight: '12–13', pax: '17–20', price: 8500, featured: false },
+  { size: 'Regular', liveWeight: '14–16', pax: '22–26', price: 9000, featured: false },
+  { size: 'Medium 1', liveWeight: '17–19', pax: '28–32', price: 9500, featured: false },
+  { size: 'Medium 2', liveWeight: '20–21', pax: '33–38', price: 10000, featured: false },
+  { size: 'Large 1', liveWeight: '22–23', pax: '37–42', price: 10500, featured: false },
+  { size: 'Large 2', liveWeight: '24–26', pax: '41–48', price: 11500, featured: false },
+  { size: 'Xtra Large', liveWeight: '27–29', pax: '47–54', price: 12500, featured: false },
+  { size: 'Jumbo 1', liveWeight: '30–32', pax: '53–61', price: 13500, featured: false },
+  { size: 'Jumbo 2', liveWeight: '33–35', pax: '59–68', price: 14500, featured: false },
+  { size: 'Fiesta 1', liveWeight: '36–38', pax: '65–74', price: 15500, featured: false },
+  { size: 'Fiesta 2', liveWeight: '39–40', pax: '70–80', price: 16500, featured: true },
 ];
+
 
 const LECHON_IMAGES = [
   '474131947_1172379714461387_3146045806033734417_n.jpg',
@@ -58,7 +60,8 @@ const GALLERY_TAGS = [
   "Lorenzo's Best",
 ];
 
-const lechon = (file) => asset(`lechon/${file}`);
+const toWebp = (file) => file.replace(/\.(jpe?g|png)$/i, '.webp');
+const lechon = (file) => asset(`opt/lechon/${toWebp(file)}`);
 
 export const FEATURES = [
   {
@@ -152,7 +155,7 @@ export const REVIEW_IMAGES = [
   '482221878_665384469389025_3150318609378314661_n.jpg',
   '482224149_665384349389037_5520799473103894569_n.jpg',
   '482243270_665384396055699_1058849029186982483_n.jpg',
-].map((file) => asset(`reviews/${file}`));
+].map((file) => asset(`opt/reviews/${file.replace(/\.(jpe?g|png)$/i, '.webp')}`));
 
 export const formatPrice = (amount) =>
   `₱${amount.toLocaleString('en-PH')}`;

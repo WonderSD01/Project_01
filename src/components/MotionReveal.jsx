@@ -27,7 +27,7 @@ export function SectionHeading({ eyebrow, title, highlight, center = false }) {
         initial={{ opacity: 0, y: 12 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="mb-3 text-xs font-extrabold uppercase tracking-[0.2em] fire-text"
+        className="mb-2 text-sm font-semibold uppercase tracking-widest fire-text"
       >
         {eyebrow}
       </motion.p>
@@ -36,7 +36,7 @@ export function SectionHeading({ eyebrow, title, highlight, center = false }) {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ delay: 0.05 }}
-        className="font-display text-3xl sm:text-4xl font-extrabold text-theme text-balance leading-tight"
+        className="font-display text-2xl font-extrabold leading-tight tracking-tight text-theme text-balance sm:text-3xl"
       >
         {title}{' '}
         {highlight && <span className="fire-text">{highlight}</span>}

@@ -36,7 +36,7 @@ export default function Navbar() {
               alt=""
               className="h-9 w-9 shrink-0 rounded-full border-2 border-fire-orange object-cover"
             />
-            <span className="font-display text-base font-extrabold text-theme sm:text-lg">
+            <span className="font-display text-lg font-extrabold leading-none tracking-tight text-theme">
               Lorenzo&apos;s <span className="fire-text">Lechon</span>
             </span>
           </a>
@@ -47,7 +47,7 @@ export default function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className={`rounded-full px-3 py-2 text-xs font-bold uppercase tracking-wider transition-all duration-200 lg:px-4 ${
+                  className={`rounded-full px-3.5 py-2 text-sm font-semibold tracking-wide transition-colors duration-200 lg:px-4 ${
                     active === link.href.slice(1)
                       ? 'bg-red-gradient text-white shadow-fire'
                       : 'text-gray-700 hover:bg-black/5 dark:text-cream/80 dark:hover:bg-white/10 dark:hover:text-white'
