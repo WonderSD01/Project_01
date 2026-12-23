@@ -20,8 +20,8 @@ export default {
         muted: '#A29E9A',
       },
       fontFamily: {
-        display: ['"Playfair Display"', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['"Segoe UI"', 'system-ui', 'sans-serif'],
+        sans: ['"Segoe UI"', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'fire-gradient':

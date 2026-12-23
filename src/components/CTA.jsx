@@ -13,7 +13,7 @@ export default function CTA() {
           />
           <div className="absolute inset-0 -z-10 bg-gradient-to-br from-fire-deep/90 via-fire-orange/70 to-fire-red/80" />
 
-          <h2 className="font-display text-3xl font-black text-white sm:text-4xl text-balance">
+          <h2 className="font-display text-2xl leading-tight tracking-tight text-white sm:text-3xl text-balance">
             Make Your Fiesta Unforgettable
           </h2>
           <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-white/90 sm:text-base">
